@@ -139,9 +139,9 @@ nav_order: 2
     </div>
     <div class="research-content">
       <div class="research-image">
-        <img src="/assets/img/research/CR_planet_subset.png" alt="planet search">
+        <a href="https://arxiv.org/abs/2612.15691" target="_blank" rel="noopener noreferrer"><img src="/assets/img/research/CR_planet_subset.png" alt="planet search"></a>
         <p style="text-align: center; font-size: 0.9em; color: #666; margin-top: 10px;">
-          Jiang et al. (in prep.; 2026 b)
+          <a href="https://arxiv.org/abs/2612.15691" target="_blank" rel="noopener noreferrer">Jiang et al. (2026), AJ, accepted</a>
         </p>
       </div>
       <div class="research-text">
