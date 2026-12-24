@@ -48,6 +48,9 @@ ninja.data = [{
           section: "News",},{id: "news-my-first-author-paper-on-the-deep-hα-imaging-survey-of-ic-348-with-hst-is-accepted-to-the-astronomical-journal-tada",
           title: 'My first-author paper on the deep Hα imaging survey of IC 348 with...',
           description: "",
+          section: "News",},{id: "news-gave-a-talk-at-rogue-worlds-3-at-the-center-for-astrophysics-harvard-amp-amp-smithsonian-on-accretion-from-wide-orbit-planets-and-free-floating-worlds-with-hst-milky-way",
+          title: 'Gave a talk at Rogue Worlds 3 at the Center for Astrophysics Harvard...',
+          description: "",
           section: "News",},{
         id: 'social-ads',
         title: 'Ads',
